@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrinho App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  
+  <section id="login-section">
+    <h2>Login</h2>
+    <input type="text" id="usuario" placeholder="Usuário">
+    <input type="password" id="password" placeholder="Senha">
+    <button id="login-btn">Acessar</button>
+  </section>
+
+  <section id="app-section" class="hidden">
+
+    <header>
+      <h2 id="user-welcome"></h2>
+      <button id="logout-btn">Sair</button>
+    </header>
+
+    <div class="input-area">
+      <input type="text" id="nome" placeholder="Nome do produto">
+      <input type="number" id="preco" placeholder="Preço">
+      <button id="add-product">🛒 Adicionar</button>
+    </div>
+
+    <h3>🛒 Carrinho</h3>
+    <ul id="carrinho"></ul>
+
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
